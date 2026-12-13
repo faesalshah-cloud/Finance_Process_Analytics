@@ -1,0 +1,1 @@
+SELECT *, receivables*30.0/revenue AS dso, inventory*30.0/cogs AS dio, payables*30.0/cogs AS dpo, receivables*30.0/revenue+inventory*30.0/cogs-payables*30.0/cogs AS ccc, receivables+inventory-payables AS net_working_capital, MIN(receivables,revenue*5.0/30)+MIN(inventory,cogs*5.0/30)+cogs*3.0/30 AS illustrative_cash_release FROM source;
