@@ -1,0 +1,1 @@
+SELECT *, amount-paid AS outstanding, CASE WHEN due_day<=asof_day THEN amount-paid ELSE 0 END AS due_now, CASE WHEN discount_day>=asof_day AND paid=0 THEN amount*discount_pct/100.0 ELSE 0 END AS available_discount FROM source;
