@@ -1,2 +1,18 @@
 # Finance_Process_Analytics
 Real-world finance process analytics covering P2P, O2C, R2R, working capital, financial controls and automated reconciliation using Python, SQL and Streamlit.
+
+
+## Finance process analytics portfolio
+
+Seven synthetic Indian business cases in INR: receivables, payables, P2P, O2C, bank reconciliation, financial close and working capital. See [business requirements and limitations](PROCESS_GUIDE.md).
+
+Each case has a CSV in data/ and a SQLite query in sql/. The Python runner loads each dataset into a temporary SQLite source table and exports the results to outputs/. The shared Streamlit dashboard provides process selection, exception charts and CSV downloads.
+
+```bash
+pip install -r requirements.txt
+python run.py
+python -m unittest discover -s tests -v
+streamlit run app.py
+```
+
+GitHub Actions validates all seven cases and publishes generated CSVs as a workflow artifact. For Streamlit Community Cloud select main and app.py. This is an educational portfolio, not a production accounting system.
