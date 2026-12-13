@@ -1,9 +1,12 @@
 import streamlit as st
 from run import run
-st.set_page_config(page_title='Finance Process Analytics',layout='wide')
-st.title('Finance Process Analytics')
+st.set_page_config(page_title="Finance Process Intelligence", layout="wide", initial_sidebar_state="expanded")
+st.title("Finance Process Intelligence")
+st.sidebar.caption("Shah Finance Analytics | Portfolio demonstration")
+st.sidebar.markdown("[Source code](https://github.com/faesalshah-cloud/Finance_Process_Analytics)")
+st.sidebar.info("Synthetic data only. Not financial advice or a production client system.")
 st.caption('Synthetic transaction data • INR • Illustrative controls')
-@st.cache_data
+@st.cache_data(max_entries=1, show_spinner='Preparing financial datasets...')
 def load():
     return run()
 results=load()
