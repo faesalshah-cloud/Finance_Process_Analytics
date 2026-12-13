@@ -1,0 +1,1 @@
+SELECT *, billed_qty*billed_price AS invoice_value, (billed_qty-received_qty)*billed_price AS receipt_variance, billed_qty*(billed_price-po_price) AS price_variance, CASE WHEN po_qty<>billed_qty OR received_qty<>billed_qty OR po_price<>billed_price OR COUNT(*) OVER(PARTITION BY supplier,invoice)>1 THEN 'review' ELSE 'matched' END AS status FROM source;
