@@ -1,0 +1,1 @@
+SELECT *, CASE WHEN completed_day IS NOT NULL THEN 'complete' WHEN due_day<asof_day THEN 'overdue' ELSE 'open' END AS status, MAX(0,COALESCE(completed_day,asof_day)-due_day) AS delay_days FROM source;
