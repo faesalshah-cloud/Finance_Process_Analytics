@@ -1,0 +1,1 @@
+SELECT *, COALESCE(bank_amount,0)-COALESCE(ledger_amount,0) AS difference, CASE WHEN ledger_amount IS NULL THEN 'bank only' WHEN bank_amount IS NULL THEN 'ledger only' WHEN ABS(bank_amount-ledger_amount)>0.01 THEN 'amount mismatch' WHEN ABS(bank_day-ledger_day)>3 THEN 'timing review' ELSE 'matched' END AS status FROM source;
