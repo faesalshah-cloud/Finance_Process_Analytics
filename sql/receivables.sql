@@ -1,0 +1,1 @@
+SELECT *, amount-paid AS outstanding, CASE WHEN asof_day>due_day THEN asof_day-due_day ELSE 0 END AS days_overdue, CASE WHEN paid=amount THEN 'closed' WHEN asof_day<=due_day THEN 'current' WHEN asof_day-due_day<=30 THEN '1-30' WHEN asof_day-due_day<=60 THEN '31-60' ELSE '61+' END AS ageing FROM source;
