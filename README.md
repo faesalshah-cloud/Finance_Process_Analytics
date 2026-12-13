@@ -16,3 +16,21 @@ streamlit run app.py
 ```
 
 GitHub Actions validates all seven cases and publishes generated CSVs as a workflow artifact. For Streamlit Community Cloud select main and app.py. This is an educational portfolio, not a production accounting system.
+
+
+## Live dashboard
+
+[![Launch Streamlit dashboard](https://img.shields.io/badge/Streamlit-Launch%20dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://shah-finance-process.streamlit.app/)
+
+[Open Finance Process Intelligence](https://shah-finance-process.streamlit.app/) — public synthetic-data demonstration. Deployment confirmed by the portfolio owner; independent browser verification pending.
+
+### Explore the finance analytics portfolio
+
+| Application | Live demo | Source |
+|---|---|---|
+| Financial Modelling Studio | [Launch](https://shah-financial-modelling.streamlit.app/) | [GitHub](https://github.com/faesalshah-cloud/Financial_Modelling) |
+| FP&A Analytics Studio | [Launch](https://shah-fpna-analytics.streamlit.app/) | [GitHub](https://github.com/faesalshah-cloud/FPNA_Analytics) |
+| Finance Process Intelligence (this project) | [Launch](https://shah-finance-process.streamlit.app/) | [GitHub](https://github.com/faesalshah-cloud/Finance_Process_Analytics) |
+| Corporate Finance Studio | [Launch](https://shah-corporate-finance.streamlit.app/) | [GitHub](https://github.com/faesalshah-cloud/Corporate_Finance) |
+| AI Finance Intelligence | [Launch](https://shah-ai-finance.streamlit.app/) | [GitHub](https://github.com/faesalshah-cloud/AI_Finance_Automation) |
+| Infrastructure Finance Studio | [Launch](https://shah-infrastructure-finance.streamlit.app/) | [GitHub](https://github.com/faesalshah-cloud/Infrastructure_Project_Finance) |
